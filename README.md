@@ -170,6 +170,3 @@ The academic project report describes manual tests of syllabus questions, out-of
 
 This repository provides the source code and local setup instructions. No hosted live demo has been configured.
 
-## Acknowledgements
-
-This is a collaborative university academic project. The original project source referenced in the report is [mca_project](https://github.com/Rohiitkumaar/mca_project). The project uses Streamlit, LangChain, ChromaDB and Google Gemini. It is not an official university service.
